@@ -1,33 +1,31 @@
 ---
 title: "Workshop"
-date: 2024-01-01
+date: 2026-08-05
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
 
+Workshop này hướng dẫn triển khai một **demo-ready MVP** từ môi trường local lên Amazon EC2. Kotaemon chạy trong Docker, dữ liệu được giữ trên root EBS volume, sao lưu thủ công sang Amazon S3, giám sát bằng các chỉ số EC2 trên Amazon CloudWatch và kiểm soát chi phí bằng AWS Budgets. Gemini API cung cấp mô hình chat và embedding từ bên ngoài AWS.
+
 {{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
+Đây là kiến trúc một máy chủ dành cho demo, chưa phải hệ thống production-ready. Workshop không xem ALB, ECS, ECR, EFS, CloudWatch Logs, CloudWatch Agent, SNS, Systems Manager Parameter Store, Amazon Bedrock hoặc Cohere là thành phần đã triển khai.
 {{% /notice %}}
 
+## Lộ trình
 
-# Đảm bảo truy cập Hybrid an toàn đến S3 bằng cách sử dụng VPC endpoint
+1. [Giới thiệu](5.1-introduction/)
+2. [Kiến trúc](5.2-architecture/)
+3. [Điều kiện tiên quyết và chạy local](5.3-prerequisites-and-local/)
+4. [Kiểm soát chi phí và khởi tạo EC2](5.4-cost-and-ec2/)
+5. [Triển khai và lưu dữ liệu bền vững](5.5-deploy-and-persist/)
+6. [Sao lưu và khôi phục](5.6-backup-and-restore/)
+7. [Giám sát và bảo mật](5.7-monitoring-and-security/)
+8. [Vận hành và xử lý sự cố](5.8-operations-and-troubleshooting/)
+9. [Chi phí, dọn dẹp và hướng phát triển](5.9-cost-cleanup-and-future/)
 
-#### Tổng quan
+## Kết quả sau workshop
 
-**AWS PrivateLink** cung cấp kết nối riêng tư đến các dịch vụ aws từ VPCs hoặc trung tâm dữ liệu (on-premise) mà không làm lộ lưu lượng truy cập ra ngoài public internet.
+Bạn sẽ có một quy trình có thể lặp lại để build và chạy Kotaemon, truy cập giao diện qua `http://PUBLIC_IP`, kiểm tra bind mount EBS, sao lưu sang S3 bằng IAM Role, theo dõi EC2 và dọn dẹp tài nguyên đúng thứ tự.
 
-Trong bài lab này, chúng ta sẽ học cách tạo, cấu hình, và kiểm tra VPC endpoints để cho phép workload của bạn tiếp cận các dịch vụ AWS mà không cần đi qua Internet công cộng.
-
-Chúng ta sẽ tạo hai loại endpoints để truy cập đến Amazon S3: gateway vpc endpoint và interface vpc endpoint. Hai loại vpc endpoints này mang đến nhiều lợi ích tùy thuộc vào việc bạn truy cập đến S3 từ môi trường cloud hay từ trung tâm dữ liệu (on-premise).
-+ **Gateway** - Tạo gateway endpoint để gửi lưu lượng đến Amazon S3 hoặc DynamoDB using private IP addresses. Bạn điều hướng lưu lượng từ VPC của bạn đến gateway endpoint bằng các bảng định tuyến (route tables)
-+ **Interface** - Tạo interface endpoint để gửi lưu lượng đến các dịch vụ điểm cuối (endpoints) sử dụng Network Load Balancer để phân phối lưu lượng. Lưu lượng dành cho dịch vụ điểm cuối được resolved bằng DNS.
-
-#### Nội dung
-
-1. [Tổng quan về workshop](5.1-Workshop-overview/)
-2. [Chuẩn bị](5.2-Prerequiste/)
-3. [Truy cập đến S3 từ VPC](5.3-S3-vpc/)
-4. [Truy cập đến S3 từ TTDL On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (làm thêm)](5.5-Policy/)
-6. [Dọn dẹp tài nguyên](5.6-Cleanup/)
+Các bước chưa có bằng chứng hoàn chỉnh được đánh dấu **TODO bằng chứng** và không được xem là đã xác nhận.

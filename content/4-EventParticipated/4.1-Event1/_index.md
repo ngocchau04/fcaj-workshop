@@ -1,98 +1,107 @@
 ---
 title: "Event 1"
-date: 2026-07-11
+date: 2026-06-20
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Summary Report: “Cloud Architect x Meet up 11/07”
+# Summary Report: “Cloud Architect”
 
 ### Event Information
 
-- **Event name:** Cloud Architect x Meet up 11/07
-- **Date:** July 11, 2026
-- **Location:** AWS Office, Ho Chi Minh City
+- **Event name:** Cloud Architect
+- **Date:** June 20, 2026
 - **Role:** Attendee
+- **Scale:** Eight teams with five members each
 
 ### Event Objectives
 
-- Watch the competition between the two remaining teams, **KLKAT** and **Ngũ Đại Hiệp**
-- Learn practical tips for AWS certification exams
-- Explore **Frontier Agent** and the use of AI agents in security
-- Connect with the cloud architecture and AWS technology community
+- Create a practical academic competition focused on cloud computing and system architecture.
+- Develop rapid thinking and teamwork under pressure.
+- Reinforce knowledge of AWS services and architecture through competition.
+- Provide opportunities for interns to meet and connect.
 
-### Key Highlights
+### Competition Format
 
-#### Competition between KLKAT and Ngũ Đại Hiệp
+- Two teams competed directly and answered questions of increasing difficulty.
+- The team with the higher score advanced to the next round.
+- If both teams had the same score, a tiebreaker question determined the winner based on response speed.
+- Eight teams participated, with five members on each team.
 
-One of the event's main activities was the competition between the two remaining teams, **KLKAT** and **Ngũ Đại Hiệp**. Their presentations and competition allowed me to observe how team members collaborated, analyzed requirements, and developed solutions within a limited time. The activity created an exciting atmosphere and highlighted the importance of logical thinking, teamwork, and the ability to present a technical solution clearly.
+#### Special Abilities
 
-#### Tips & Tricks for AWS certification exams
+- **Minimum Risk** *(one use)*: A team could use this when uncertain. An incorrect answer received no penalty, while a correct answer earned half the question's points.
+- **Star of Hope** *(one use)*: A team could use this when highly confident. A correct answer earned double points, while an incorrect answer incurred a double penalty.
 
-The speaker shared several practical techniques for preparing for and taking AWS certification exams:
+### Question Topics
 
-- **Use elimination:** Remove clearly incorrect or irrelevant answers first to narrow the available choices.
-- **Do not overthink:** Stay focused on the question's requirements and favor the simplest, most direct solution that satisfies them.
-- **Watch for keywords:** Pay close attention to terms such as **“NOT”**, **“LEAST”**, and other phrases that can completely change what a question asks.
-- **Understand AWS services:** Knowing the purpose, characteristics, and use cases of each AWS service is more effective than memorizing answers.
+#### Core AWS Services
 
-#### Meet the Frontier Agent
+- **Amazon EC2:** Virtual servers in the cloud with control over the operating system and infrastructure configuration.
+- **Amazon S3:** Object storage in the cloud.
+- **Amazon RDS:** An AWS managed relational database service.
+- **AWS Lambda:** Event-driven serverless compute without direct server management.
+- **Amazon ECS:** A service for orchestrating and running containers on AWS.
+- **AWS Elastic Beanstalk:** Application deployment with AWS managing much of the supporting infrastructure.
 
-The “Meet the Frontier Agent” session introduced an AI agent for security tasks with three main capabilities:
+#### System Architecture
 
-- **Autonomous Reasoning:** Powered by **Amazon Bedrock**, the agent plans and executes security tasks without continuous human intervention.
-- **Full Lifecycle:** It covers **Design Review**, **Code Security**, and **Active Penetration Testing**.
-- **Verifiable Findings:** Unlike conventional LLM chatbots, it verifies vulnerabilities by attempting real exploitation, producing findings supported by evidence.
+- **Microservices Architecture:** Dividing a system into independent services with focused responsibilities.
+- **Event-Driven Architecture:** Publish/Subscribe, Point-to-point, and Streaming patterns.
+- **Domain-Driven Design:** Designing systems around the business domain and its rules.
+- **Serverless, Containers, and VMs:** Criteria for selecting the right compute model for each problem.
+
+#### Cloud Strategy
+
+- **Scaling:** The difference between scaling up and scaling out.
+- **Cost Optimization:** Managing and removing unused resources to avoid unnecessary costs.
+- **Shared Responsibility Model:** How operational responsibilities change across EC2, ECS, Fargate, and Lambda.
+
+### Participation Activities
+
+- I watched the teams compete, listened to each question, and considered my own answer before the official result was announced.
+- By observing team discussions and strategies, I learned how participants applied AWS knowledge, answered rapidly, and collaborated under time pressure.
 
 ### Key Takeaways
 
-#### Teamwork and Problem-Solving
+#### Cloud and AWS Knowledge
 
-- The competition between KLKAT and Ngũ Đại Hiệp showed that a strong solution combines technical knowledge, effective collaboration, and clear presentation.
-- When working under time constraints, a team should divide responsibilities effectively and focus on the most important requirements.
+- Better understood the differences and use cases of Amazon EC2, Amazon ECS, AWS Elastic Beanstalk, and AWS Lambda.
+- Learned when serverless may be more suitable than a traditional server model.
+- Understood how AWS costs can arise and why unused resources such as snapshots and idle instances should be cleaned up.
+- Reinforced knowledge of synchronous, asynchronous, publish/subscribe, and streaming communication patterns and their trade-offs.
 
-#### AWS Certification Preparation
+#### Teamwork
 
-- Understand AWS services and their use cases instead of relying on memorization.
-- Elimination and keyword recognition help save time and prevent mistakes caused by missing part of a question.
-- Regular practice with sample questions builds familiarity with exam wording and structure.
+- Observed how teams assigned questions according to each member's strengths.
+- Recognized how concise discussion and rapid agreement affected competition results.
+- Learned how teams managed risk by choosing the right time to use special abilities instead of guessing without evidence.
 
-#### A New Perspective on AI in Security
+#### Rapid Thinking
 
-- AI agents can support design reviews, source-code security, and active penetration testing.
-- Autonomous planning enables an agent to handle complex sequences of tasks with less manual work.
-- Security findings should be supported by practical evidence instead of relying only on generated language-model responses.
+- Following questions under time pressure helped me think more quickly than theory-only study.
+- I learned the value of recognizing knowledge gaps and choosing a lower-risk option when uncertain.
+- I actively analyzed each question and tried to eliminate incorrect choices before hearing the official answer.
 
-### Applying the Knowledge
+#### Networking
 
-- Use elimination and keyword recognition when practicing for AWS certification exams.
-- Organize a study plan by AWS service category and combine theory with scenario-based exercises.
-- Improve analysis, teamwork, and presentation skills through competitions and workshops.
-- Explore Amazon Bedrock, AI agents, and their potential use in security-testing workflows.
-- Verify AI-generated results before applying them in real environments.
+- Met and learned from interns in other teams with different backgrounds.
+- Built additional connections within the cloud and technology community.
+- Gained a clearer view of the cohort's overall knowledge level and areas for further study.
 
 ### Event Experience
 
-Attending **Cloud Architect x Meet up 11/07** was an energetic and valuable experience. The competition between **KLKAT** and **Ngũ Đại Hiệp** taught me more about teamwork, requirement analysis, and solution presentation. The AWS certification tips were practical and could be applied immediately to my study and practice process.
+Attending **Cloud Architect** was an enjoyable and valuable experience that presented cloud computing knowledge through an exciting competition. It was my first time watching a technical knowledge game show, where time pressure and a competitive atmosphere felt very different from ordinary study.
 
-The Frontier Agent session also broadened my perspective on AI in security. An AI agent can go beyond answering questions to planning, executing tasks, and verifying results. In addition to the technical knowledge, the event provided an opportunity to connect with others who share an interest in cloud technology and AWS.
+While watching the teams, I considered each question and compared my answer with the official result. This revealed knowledge gaps that I need to address, particularly in advanced AWS services. The Minimum Risk and Star of Hope abilities also showed how teams balanced confidence, points, and risk instead of merely selecting an answer.
 
-### Event Photos
+Observing the team competition demonstrated the importance of fast, effective communication. Teams sometimes had only a few seconds to discuss and agree on an answer. Because every member had strengths in different areas, assigning the right person and coordinating effectively mattered more than individual ability alone.
 
-<figure>
-  <img src="/images/Event%202026-07-11%20at%2018.37.06.jpeg" alt="Commemorative photo at Cloud Architect x Meet up 11/07" style="width: 100%; height: auto;">
-  <figcaption>Attendees and organizers taking a commemorative photo at the event.</figcaption>
-</figure>
+### Lessons Learned
 
-<figure>
-  <img src="/images/Event%202026-07-11%20at%2018.37.09.jpeg" alt="AWS certification exam tips session" style="width: 100%; height: auto;">
-  <figcaption>Tips & Tricks for AWS certification exams.</figcaption>
-</figure>
+- Theory should be combined with hands-on practice; reading documentation is not enough without using the services directly.
+- Questions I could not answer helped identify exactly what I should learn before participating in real projects.
+- I should review AWS services and system architecture more systematically and spend more time practicing in the AWS Management Console.
 
-<figure>
-  <img src="/images/Event%202026-07-11%20at%2018.37.12.jpeg" alt="Meet the Frontier Agent session" style="width: 100%; height: auto;">
-  <figcaption>An introduction to Frontier Agent and the use of AI agents in security.</figcaption>
-</figure>
-
-> Overall, the event helped me gain experience in teamwork, AWS certification preparation, and the potential of AI agents in software security.
+> Overall, Cloud Architect was more than a competition. It clearly reflected what I already understood and what I still need to improve, making it a practical and valuable learning experience.

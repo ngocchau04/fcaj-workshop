@@ -1,115 +1,154 @@
 ---
 title: "Proposal"
-date: 2024-01-01
+date: 2026-07-30
 weight: 2
 chapter: false
 pre: " <b> 2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-In this section, you need to summarize the contents of the workshop that you **plan** to conduct.
+# Project Proposal: “Triển khai hệ thống RAG Chat Kotaemon trên AWS”
 
-# IoT Weather Platform for Lab Research
-## A Unified AWS Serverless Solution for Real-Time Weather Monitoring
+## 1. Team Information
 
-### 1. Executive Summary
-The IoT Weather Platform is designed for the ITea Lab team in Ho Chi Minh City to enhance weather data collection and analysis. It supports up to 5 weather stations, with potential scalability to 10-15, utilizing Raspberry Pi edge devices with ESP32 sensors to transmit data via MQTT. The platform leverages AWS Serverless services to deliver real-time monitoring, predictive analytics, and cost efficiency, with access restricted to 5 lab members via Amazon Cognito.
+The project is developed as part of the **First Cloud AI Journey – AWS Workforce Bootcamp** by a team of students from Saigon University.
 
-### 2. Problem Statement
-### What’s the Problem?
-Current weather stations require manual data collection, becoming unmanageable with multiple units. There is no centralized system for real-time data or analytics, and third-party platforms are costly and overly complex.
+### Team Members
 
-### The Solution
-The platform uses AWS IoT Core to ingest MQTT data, AWS Lambda and API Gateway for processing, Amazon S3 for storage (including a data lake), and AWS Glue Crawlers and ETL jobs to extract, transform, and load data from the S3 data lake to another S3 bucket for analysis. AWS Amplify with Next.js provides the web interface, and Amazon Cognito ensures secure access. Similar to Thingsboard and CoreIoT, users can register new devices and manage connections, though this platform operates on a smaller scale and is designed for private use. Key features include real-time dashboards, trend analysis, and low operational costs.
+1. **Đàm Thị Ngọc Châu**
+2. **Phan Thị Hồng Nhiên**
+3. **Võ Hoàng Kim Quyên**
+4. **Phan Thị Hải Vân**
+5. **Lê Gia Hân**
 
-### Benefits and Return on Investment
-The solution establishes a foundational resource for lab members to develop a larger IoT platform, serving as a study resource, and provides a data foundation for AI enthusiasts for model training or analysis. It reduces manual reporting for each station via a centralized platform, simplifying management and maintenance, and improves data reliability. Monthly costs are $0.66 USD per the AWS Pricing Calculator, with a 12-month total of $7.92 USD. All IoT equipment costs are covered by the existing weather station setup, eliminating additional development expenses. The break-even period of 6-12 months is achieved through significant time savings from reduced manual work.
+## 2. Project Overview
 
-### 3. Solution Architecture
-The platform employs a serverless AWS architecture to manage data from 5 Raspberry Pi-based stations, scalable to 15. Data is ingested via AWS IoT Core, stored in an S3 data lake, and processed by AWS Glue Crawlers and ETL jobs to transform and load it into another S3 bucket for analysis. Lambda and API Gateway handle additional processing, while Amplify with Next.js hosts the dashboard, secured by Cognito. The architecture is detailed below:
+This project proposes deploying the **Kotaemon RAG Chat system** on AWS. Kotaemon is an open-source application that allows users to upload documents and ask questions about their content. The team will configure Gemini models for chat and embeddings, package the application with Docker, and establish deployment, persistent storage, backup, monitoring, and cost-control processes on AWS.
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+The system will run on a single **Amazon EC2 t3.medium** instance. Application data will be separated from the container lifecycle and stored on **Amazon EBS**, while backups will be synchronized to a private **Amazon S3** bucket through an IAM Role. **Amazon CloudWatch** will monitor basic EC2 metrics, and **AWS Budgets** will support cost control. Gemini API will provide chat and embedding capabilities as a service external to AWS.
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+The architecture targets a learning and demonstration environment, prioritizing simplicity, reproducibility, and low cost rather than immediate production readiness.
 
-### AWS Services Used
-- **AWS IoT Core**: Ingests MQTT data from 5 stations, scalable to 15.
-- **AWS Lambda**: Processes data and triggers Glue jobs (two functions).
-- **Amazon API Gateway**: Facilitates web app communication.
-- **Amazon S3**: Stores raw data in a data lake and processed outputs (two buckets).
-- **AWS Glue**: Crawlers catalog data, and ETL jobs transform and load it.
-- **AWS Amplify**: Hosts the Next.js web interface.
-- **Amazon Cognito**: Secures access for lab users.
+## 3. Background and Problem
 
-### Component Design
-- **Edge Devices**: Raspberry Pi collects and filters sensor data, sending it to IoT Core.
-- **Data Ingestion**: AWS IoT Core receives MQTT messages from the edge devices.
-- **Data Storage**: Raw data is stored in an S3 data lake; processed data is stored in another S3 bucket.
-- **Data Processing**: AWS Glue Crawlers catalog the data, and ETL jobs transform it for analysis.
-- **Web Interface**: AWS Amplify hosts a Next.js app for real-time dashboards and analytics.
-- **User Management**: Amazon Cognito manages user access, allowing up to 5 active accounts.
+Running a RAG application only on a local computer limits access and makes demonstrations difficult. Moving the application to the cloud makes it accessible through a browser but introduces requirements for persistent storage, backup, access control, monitoring, and cost management.
 
-### 4. Technical Implementation
-**Implementation Phases**
-This project has two parts—setting up weather edge stations and building the weather platform—each following 4 phases:
-- Build Theory and Draw Architecture: Research Raspberry Pi setup with ESP32 sensors and design the AWS serverless architecture (1 month pre-internship)
-- Calculate Price and Check Practicality: Use AWS Pricing Calculator to estimate costs and adjust if needed (Month 1).
-- Fix Architecture for Cost or Solution Fit: Tweak the design (e.g., optimize Lambda with Next.js) to stay cost-effective and usable (Month 2).
-- Develop, Test, and Deploy: Code the Raspberry Pi setup, AWS services with CDK/SDK, and Next.js app, then test and release to production (Months 2-3).
+A container may be stopped, deleted, or recreated during operation. If all application data remains inside the container's writable layer, uploaded documents, databases, and vector indexes may be lost. The project therefore separates important data onto EBS and maintains an independent backup in S3.
 
-**Technical Requirements**
-- Weather Edge Station: Sensors (temperature, humidity, rainfall, wind speed), a microcontroller (ESP32), and a Raspberry Pi as the edge device. Raspberry Pi runs Raspbian, handles Docker for filtering, and sends 1 MB/day per station via MQTT over Wi-Fi.
-- Weather Platform: Practical knowledge of AWS Amplify (hosting Next.js), Lambda (minimal use due to Next.js), AWS Glue (ETL), S3 (two buckets), IoT Core (gateway and rules), and Cognito (5 users). Use AWS CDK/SDK to code interactions (e.g., IoT Core rules to S3). Next.js reduces Lambda workload for the fullstack web app.
+## 4. Project Objectives
 
-### 5. Timeline & Milestones
-**Project Timeline**
-- Pre-Internship (Month 0): 1 month for planning and old station review.
-- Internship (Months 1-3): 3 months.
-    - Month 1: Study AWS and upgrade hardware.
-    - Month 2: Design and adjust architecture.
-    - Month 3: Implement, test, and launch.
-- Post-Launch: Up to 1 year for research.
+- Deploy the Kotaemon interface on Amazon EC2 for browser access.
+- Package the application with Docker for a consistent deployment environment.
+- Configure Gemini API for chat and embeddings.
+- Preserve application data when the container restarts or is recreated.
+- Back up important data from EBS to S3 through an IAM Role without storing long-term access keys on the server.
+- Monitor EC2 with CloudWatch and control spending with AWS Budgets.
+- Define startup, validation, troubleshooting, backup, and cleanup procedures.
+- Document the limitations of the demo architecture and propose a realistic improvement roadmap.
 
-### 6. Budget Estimation
-You can find the budget estimation on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01).  
-Or you can download the [Budget Estimation File](../attachments/budget_estimation.pdf).
+## 5. RAG Processing Flow
 
-### Infrastructure Costs
-- AWS Services:
-    - AWS Lambda: $0.00/month (1,000 requests, 512 MB storage).
-    - S3 Standard: $0.15/month (6 GB, 2,100 requests, 1 GB scanned).
-    - Data Transfer: $0.02/month (1 GB inbound, 1 GB outbound).
-    - AWS Amplify: $0.35/month (256 MB, 500 ms requests).
-    - Amazon API Gateway: $0.01/month (2,000 requests).
-    - AWS Glue ETL Jobs: $0.02/month (2 DPUs).
-    - AWS Glue Crawlers: $0.07/month (1 crawler).
-    - MQTT (IoT Core): $0.08/month (5 devices, 45,000 messages).
+The system consists of two main flows:
 
-Total: $0.7/month, $8.40/12 months
+1. **Document ingestion and indexing:** Users upload PDF files or provide URLs. The system normalizes the content, splits it into chunks of approximately 1,024 tokens with a 256-token overlap, creates Gemini embeddings, and stores the data for retrieval.
+2. **Question answering:** The system performs hybrid retrieval using vector and full-text search, selects relevant chunks, constructs context, and sends it to the chat model to generate an answer with source citations.
 
-- Hardware: $265 one-time (Raspberry Pi 5 and sensors).
+<figure>
+  <img src="/images/2-Proposal/rag-processing-flow.png" alt="RAG processing flow in the Kotaemon project" style="width: 100%; height: auto;">
+  <figcaption>Document ingestion, indexing, retrieval, and answer-generation flow.</figcaption>
+</figure>
 
-### 7. Risk Assessment
-#### Risk Matrix
-- Network Outages: Medium impact, medium probability.
-- Sensor Failures: High impact, low probability.
-- Cost Overruns: Medium impact, low probability.
+## 6. Proposed Solution Architecture
 
-#### Mitigation Strategies
-- Network: Local storage on Raspberry Pi with Docker.
-- Sensors: Regular checks and spares.
-- Cost: AWS budget alerts and optimization.
+### Main Components
 
-#### Contingency Plans
-- Revert to manual methods if AWS fails.
-- Use CloudFormation for cost-related rollbacks.
+- **Amazon EC2:** Runs Ubuntu, Docker, and Kotaemon. EC2 port 80 maps to the application's container port 7860.
+- **Amazon EBS:** Stores Kotaemon application data through a bind mount, making it independent of the container lifecycle.
+- **Amazon S3:** Stores backups in a private bucket with Block Public Access and server-side encryption.
+- **AWS IAM:** Provides an IAM Role for temporary EC2 access to S3.
+- **Amazon VPC and Security Group:** Control access to EC2 for administration and the demo interface.
+- **Amazon CloudWatch:** Monitors EC2 metrics and provides a CPU threshold alarm.
+- **AWS Budgets:** Tracks project spending and warns when usage approaches the budget.
+- **Gemini API:** An external service used for chat and embeddings.
 
-### 8. Expected Outcomes
-#### Technical Improvements: 
-Real-time data and analytics replace manual processes.  
-Scalable to 10-15 stations.
-#### Long-term Value
-1-year data foundation for AI research.  
-Reusable for future projects.
+<figure>
+  <img src="/images/2-Proposal/rag-current-architecture.png" alt="Proposed AWS architecture for Kotaemon RAG" style="width: 100%; height: auto;">
+  <figcaption>A single EC2 architecture with EBS, S3, CloudWatch, and Gemini API.</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/2-Proposal/rag-aws-architecture.png" alt="Overall RAG Chat deployment architecture on AWS" style="width: 100%; height: auto;">
+  <figcaption>Overall integration of users, VPC, EC2, EBS, S3, CloudWatch, AWS Budgets, and Gemini API.</figcaption>
+</figure>
+
+## 7. Project Scope
+
+### In Scope
+
+- One EC2 instance running Docker and Kotaemon.
+- EBS-backed application data through a bind mount.
+- Private S3 backups.
+- IAM Role access from EC2 to S3.
+- Basic CloudWatch metrics and a CPU alarm.
+- AWS Budgets for cost awareness.
+- HTTP access through a public IPv4 address for demonstration.
+- Gemini API for chat and embeddings.
+
+### Outside the Initial Scope
+
+- Multi-instance clusters, High Availability, or Auto Scaling.
+- HTTPS, a custom domain, AWS WAF, and an Application Load Balancer.
+- Amazon ECS Fargate, Amazon ECR, Amazon EFS, and NAT Gateway.
+- CloudWatch Agent, centralized application logs, and complete tracing.
+- Scheduled backups and periodic recovery testing.
+- Quantitative RAG evaluation using a standard question set.
+
+## 8. Implementation Plan
+
+### Phase 1 – Application Preparation
+
+- Run Kotaemon with Docker locally.
+- Configure Gemini for chat and embeddings.
+- Verify document upload, indexing, question answering, and citations.
+
+### Phase 2 – AWS Infrastructure
+
+- Create a budget and select an appropriate AWS Region.
+- Launch an EC2 t3.medium instance with EBS and a Security Group.
+- Attach an IAM Role to EC2 and create a private S3 bucket.
+
+### Phase 3 – Deployment and Storage
+
+- Install Docker, Git, and AWS CLI on EC2.
+- Build and run the Kotaemon container.
+- Configure an EBS bind mount for persistent application data.
+- Synchronize important data from EBS to S3.
+
+### Phase 4 – Monitoring and Validation
+
+- Monitor EC2 with CloudWatch and configure a CPU alarm.
+- Validate interface access, data persistence, and backup behavior.
+- Review IAM permissions, S3 privacy, and API key handling.
+- Capture deployment evidence and complete operational documentation.
+
+## 9. Risks and Mitigations
+
+- **Insufficient EC2 resources:** Use t3.medium, limit document size, and monitor resource usage.
+- **Unexpected container termination:** Configure a restart policy and review logs during recovery.
+- **Data loss after container recreation:** Use an EBS bind mount and maintain backups in S3.
+- **Gemini API quota errors:** Control request rates, implement appropriate retries, and prepare a fallback strategy.
+- **Exposed API keys:** Exclude `.env` from version control, restrict access, and rotate keys when necessary.
+- **Unexpected costs:** Configure AWS Budgets, stop EC2 when unused, and clean up resources after the demo.
+- **Public S3 access:** Enable Block Public Access and review bucket policies.
+
+## 10. Expected Outcomes
+
+- A demonstrable RAG Chat prototype hosted on AWS.
+- Persistent application data stored on EBS rather than inside the container.
+- Private S3 backups accessed through an IAM Role.
+- Visibility into EC2 health and project spending.
+- Documented deployment, validation, backup, troubleshooting, and cleanup procedures.
+- A foundation for future improvements such as HTTPS, automated backups, centralized logging, and scalable architecture.
+
+> The project aims for an architecture appropriate for learning and demonstration: simple, verifiable, and cost-controlled. Clearly documenting the initial limitations creates a practical improvement path without presenting the prototype as a production-ready system.
+
+**Source document:** [Triển khai hệ thống RAG Chat Kotaemon trên AWS](https://docs.google.com/document/d/1SgJJmK9lKa6ozE8CjjDr7DghgonUofeexZv7jbD2LpI/edit?tab=t.0)

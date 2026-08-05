@@ -1,98 +1,107 @@
 ---
 title: "Event 1"
-date: 2026-07-11
+date: 2026-06-20
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Bài thu hoạch “Cloud Architect x Meet up 11/07”
+# Bài thu hoạch “Cloud Architect”
 
 ### Thông Tin Sự Kiện
 
-- **Tên sự kiện:** Cloud Architect x Meet up 11/07
-- **Thời gian:** Ngày 11/07/2026
-- **Địa điểm:** Văn phòng AWS, TP. Hồ Chí Minh
+- **Tên sự kiện:** Cloud Architect
+- **Thời gian:** Ngày 20/06/2026
 - **Vai trò:** Người tham dự
+- **Quy mô:** 8 đội, mỗi đội gồm 5 thành viên
 
 ### Mục Đích Của Sự Kiện
 
-- Theo dõi phần thi đấu của hai đội còn lại là **KLKAT** và **Ngũ Đại Hiệp**
-- Học hỏi kinh nghiệm và các mẹo làm bài thi chứng chỉ AWS
-- Tìm hiểu về **Frontier Agent** và khả năng ứng dụng AI agent trong lĩnh vực bảo mật
-- Giao lưu và kết nối với cộng đồng yêu thích kiến trúc cloud và công nghệ AWS
+- Tạo sân chơi học thuật thực chiến về Cloud Computing và thiết kế kiến trúc hệ thống.
+- Rèn luyện tư duy nhanh và khả năng làm việc nhóm dưới áp lực.
+- Củng cố kiến thức về các dịch vụ AWS và kiến trúc hệ thống thông qua hình thức thi đấu.
+- Tạo cơ hội giao lưu, kết nối giữa các thực tập sinh.
 
-### Nội Dung Nổi Bật
+### Thể Lệ Thi Đấu
 
-#### Phần thi đấu giữa KLKAT và Ngũ Đại Hiệp
+- Hai đội thi đấu trực tiếp và lần lượt trả lời các câu hỏi có độ khó tăng dần.
+- Đội đạt nhiều điểm hơn sẽ bước tiếp vào vòng sau.
+- Nếu hai đội bằng điểm, câu hỏi tiebreaker được sử dụng; đội trả lời nhanh hơn sẽ giành chiến thắng.
+- Cuộc thi có tổng cộng 8 đội, mỗi đội gồm 5 thành viên.
 
-Một trong những hoạt động chính của sự kiện là phần thi đấu của hai đội còn lại: **KLKAT** và **Ngũ Đại Hiệp**. Qua phần trình bày và tranh tài của hai đội, em có cơ hội quan sát cách các thành viên phối hợp, phân tích yêu cầu và đưa ra giải pháp trong thời gian giới hạn. Hoạt động này tạo không khí sôi nổi cho sự kiện, đồng thời cho thấy vai trò quan trọng của tư duy logic, khả năng làm việc nhóm và kỹ năng trình bày một giải pháp kỹ thuật.
+#### Kỹ Năng Đặc Biệt
 
-#### Tips & Tricks khi thi các chứng chỉ AWS
+- **Rủi ro tối thiểu** *(1 lượt)*: Được sử dụng khi đội chưa chắc chắn về đáp án. Nếu trả lời sai, đội không bị trừ điểm; nếu đúng, đội nhận một nửa số điểm của câu hỏi.
+- **Ngôi sao hy vọng** *(1 lượt)*: Được sử dụng khi đội tự tin nhất. Trả lời đúng được nhân đôi điểm, nhưng trả lời sai cũng bị trừ gấp đôi.
 
-Diễn giả chia sẻ một số kinh nghiệm thực tế có thể áp dụng khi ôn tập và làm bài thi chứng chỉ AWS:
+### Nội Dung Câu Hỏi
 
-- **Sử dụng kỹ thuật loại trừ:** Loại bỏ trước các đáp án sai rõ ràng hoặc không liên quan để thu hẹp phạm vi lựa chọn.
-- **Không suy diễn quá phức tạp:** Cần bám sát yêu cầu của câu hỏi và ưu tiên giải pháp đơn giản, trực tiếp, đáp ứng đúng mục tiêu.
-- **Đọc kỹ từ khóa:** Đặc biệt chú ý các từ như **“NOT”**, **“LEAST”** hoặc các cụm từ có thể làm thay đổi hoàn toàn yêu cầu của câu hỏi.
-- **Nắm bản chất dịch vụ:** Hiểu mục đích, đặc điểm và trường hợp sử dụng của từng dịch vụ AWS sẽ hiệu quả hơn việc chỉ ghi nhớ đáp án.
+#### Dịch Vụ AWS Cơ Bản
 
-#### Meet the Frontier Agent
+- **Amazon EC2 (Elastic Compute Cloud):** Cung cấp máy chủ ảo trên cloud với khả năng kiểm soát hệ điều hành và cấu hình hạ tầng.
+- **Amazon S3 (Simple Storage Service):** Dịch vụ lưu trữ object trên cloud.
+- **Amazon RDS:** Dịch vụ cơ sở dữ liệu quan hệ được AWS quản lý.
+- **AWS Lambda:** Dịch vụ serverless compute, thực thi code theo sự kiện mà không cần trực tiếp quản lý server.
+- **Amazon ECS:** Dịch vụ điều phối và chạy container trên AWS.
+- **AWS Elastic Beanstalk:** Hỗ trợ triển khai ứng dụng trong khi AWS quản lý phần lớn hạ tầng liên quan.
 
-Phần “Meet the Frontier Agent” giới thiệu một AI agent dành cho các tác vụ bảo mật với ba đặc điểm chính:
+#### Kiến Trúc Hệ Thống
 
-- **Autonomous Reasoning:** Được vận hành bởi **Amazon Bedrock**, agent có khả năng tự lập kế hoạch và thực hiện các tác vụ bảo mật mà không cần con người can thiệp liên tục.
-- **Full Lifecycle:** Hỗ trợ xuyên suốt nhiều giai đoạn, bao gồm **Design Review**, **Code Security** và **Active Penetration Testing**.
-- **Verifiable Findings:** Khác với chatbot LLM thông thường, agent xác minh lỗ hổng bằng cách thử khai thác thực tế, nhờ đó cung cấp kết quả có thể kiểm chứng.
+- **Microservices Architecture:** Chia hệ thống thành các dịch vụ độc lập, mỗi dịch vụ đảm nhiệm một chức năng cụ thể.
+- **Event-Driven Architecture:** Tìm hiểu các pattern Publish/Subscribe, Point-to-point và Streaming.
+- **Domain-Driven Design (DDD):** Thiết kế hệ thống bắt đầu từ business domain và các quy tắc nghiệp vụ.
+- **Serverless, Container và VM:** Phân tích tiêu chí lựa chọn mô hình compute phù hợp với từng bài toán.
+
+#### Chiến Lược Cloud
+
+- **Scaling:** Phân biệt scale up — nâng cấp tài nguyên máy — và scale out — tăng số lượng máy.
+- **Cost Optimization:** Quản lý, theo dõi và dọn dẹp tài nguyên không còn sử dụng để tránh lãng phí chi phí.
+- **Shared Responsibility Model:** Hiểu sự thay đổi về trách nhiệm quản lý khi sử dụng EC2, ECS, Fargate và Lambda.
+
+### Hoạt Động Tham Gia
+
+- Em theo dõi phần tranh tài của các đội, lắng nghe câu hỏi và tự suy nghĩ đáp án trước khi ban tổ chức công bố kết quả.
+- Qua cách các đội thảo luận và lựa chọn chiến thuật, em quan sát được việc vận dụng kiến thức AWS, phản xạ xử lý câu hỏi và kỹ năng phối hợp dưới áp lực thời gian.
 
 ### Những Gì Học Được
 
-#### Kỹ Năng Làm Việc Nhóm Và Giải Quyết Vấn Đề
+#### Kiến Thức Cloud Và AWS
 
-- Phần thi đấu giữa KLKAT và Ngũ Đại Hiệp cho thấy một giải pháp tốt cần kết hợp kiến thức kỹ thuật, sự phối hợp giữa các thành viên và cách trình bày rõ ràng.
-- Khi làm việc dưới giới hạn thời gian, cần phân chia nhiệm vụ hợp lý và tập trung vào yêu cầu quan trọng nhất.
+- Hiểu rõ hơn sự khác biệt và trường hợp sử dụng của Amazon EC2, Amazon ECS, AWS Elastic Beanstalk và AWS Lambda.
+- Nắm được những trường hợp nên sử dụng serverless thay cho server truyền thống.
+- Hiểu cách chi phí AWS có thể phát sinh và tầm quan trọng của việc dọn dẹp tài nguyên không còn sử dụng như snapshot hoặc idle instance.
+- Củng cố kiến thức về giao tiếp synchronous, asynchronous, publish/subscribe và streaming cùng sự đánh đổi của từng pattern.
 
-#### Phương Pháp Ôn Thi Chứng Chỉ AWS
+#### Kỹ Năng Làm Việc Nhóm
 
-- Cần hiểu rõ chức năng và trường hợp sử dụng của các dịch vụ AWS thay vì học thuộc máy móc.
-- Kỹ thuật loại trừ và khả năng nhận diện từ khóa giúp tiết kiệm thời gian, hạn chế lựa chọn sai do đọc thiếu yêu cầu.
-- Việc luyện tập thường xuyên với câu hỏi mẫu giúp làm quen với cách diễn đạt và cấu trúc của đề thi.
+- Qua việc quan sát, em hiểu cách các đội phân công câu hỏi dựa trên thế mạnh kiến thức của từng thành viên.
+- Nhận thấy khả năng trao đổi ngắn gọn và thống nhất đáp án nhanh có ảnh hưởng lớn đến kết quả thi đấu.
+- Học được cách các đội quản lý rủi ro khi lựa chọn thời điểm sử dụng kỹ năng đặc biệt thay vì trả lời thiếu cơ sở.
 
-#### Góc Nhìn Về AI Trong Bảo Mật
+#### Kỹ Năng Tư Duy Nhanh
 
-- AI agent có thể hỗ trợ từ đánh giá thiết kế, kiểm tra bảo mật mã nguồn đến kiểm thử xâm nhập chủ động.
-- Khả năng tự lập kế hoạch giúp agent xử lý chuỗi tác vụ phức tạp với ít thao tác thủ công hơn.
-- Kết quả bảo mật cần được xác minh bằng bằng chứng thực tế thay vì chỉ dựa vào nội dung do mô hình ngôn ngữ tạo ra.
+- Việc theo dõi câu hỏi trong điều kiện giới hạn thời gian giúp em luyện phản xạ tư duy nhanh hơn so với chỉ học lý thuyết.
+- Em hiểu giá trị của việc nhận biết giới hạn kiến thức và lựa chọn phương án ít rủi ro khi chưa đủ chắc chắn.
+- Em chủ động phân tích câu hỏi và thử loại trừ đáp án sai trước khi nghe câu trả lời chính thức.
 
-### Ứng Dụng Vào Học Tập Và Công Việc
+#### Giao Lưu Và Kết Nối
 
-- Áp dụng kỹ thuật loại trừ và chú ý từ khóa khi luyện thi các chứng chỉ AWS.
-- Xây dựng kế hoạch học theo từng nhóm dịch vụ, kết hợp kiến thức lý thuyết với bài tập tình huống.
-- Rèn luyện kỹ năng phân tích, phối hợp nhóm và trình bày giải pháp qua các hoạt động thi đấu hoặc workshop.
-- Tìm hiểu thêm về Amazon Bedrock, AI agent và khả năng ứng dụng trong quy trình kiểm thử bảo mật.
-- Luôn kiểm chứng các kết quả do AI cung cấp trước khi sử dụng trong môi trường thực tế.
+- Có cơ hội gặp gỡ, trao đổi và học hỏi từ các thực tập sinh ở những nhóm khác nhau.
+- Mở rộng kết nối trong cộng đồng Cloud và công nghệ.
+- Hiểu rõ hơn mặt bằng kiến thức của các bạn cùng khóa để xây dựng định hướng ôn tập phù hợp.
 
-### Trải Nghiệm Tại Sự Kiện
+### Trải Nghiệm Trong Sự Kiện
 
-Tham gia **Cloud Architect x Meet up 11/07** là một trải nghiệm bổ ích và nhiều năng lượng. Phần thi đấu giữa **KLKAT** và **Ngũ Đại Hiệp** giúp em học hỏi thêm về cách làm việc nhóm, xử lý yêu cầu và trình bày giải pháp. Những mẹo thi chứng chỉ AWS mang tính thực tế, có thể áp dụng ngay vào quá trình học và luyện đề.
+Tham dự **Cloud Architect** là một trải nghiệm thú vị và bổ ích, giúp em tiếp cận kiến thức Cloud Computing thông qua một cuộc thi sôi nổi. Đây là lần đầu em theo dõi một game show kiến thức kỹ thuật, nơi áp lực thời gian và không khí cạnh tranh tạo ra cảm giác rất khác so với việc học thông thường.
 
-Nội dung về Frontier Agent cũng mở rộng góc nhìn của em về vai trò của AI trong bảo mật. AI agent không chỉ trả lời câu hỏi mà còn có thể lập kế hoạch, thực hiện tác vụ và xác minh kết quả. Bên cạnh kiến thức chuyên môn, sự kiện còn tạo cơ hội giao lưu với nhiều bạn có cùng định hướng về cloud và AWS.
+Trong lúc theo dõi các đội thi đấu, em tự suy nghĩ và đối chiếu câu trả lời của mình với đáp án được công bố. Qua đó, em nhận ra một số lỗ hổng kiến thức cần bổ sung, đặc biệt ở những dịch vụ AWS chuyên sâu. Hai kỹ năng “Rủi ro tối thiểu” và “Ngôi sao hy vọng” cũng cho thấy các đội phải cân nhắc giữa mức độ tự tin, số điểm và rủi ro thay vì chỉ tập trung chọn đáp án.
 
-### Một Số Hình Ảnh Khi Tham Gia Sự Kiện
+Quan sát phần thi theo đội giúp em thấy rõ tầm quan trọng của giao tiếp nhanh và hiệu quả. Các đội đôi khi chỉ có vài giây để trao đổi và thống nhất câu trả lời. Mỗi thành viên có thế mạnh ở một lĩnh vực khác nhau, vì vậy việc phân công đúng người và phối hợp tốt có giá trị hơn năng lực riêng lẻ của một cá nhân.
 
-<figure>
-  <img src="/images/Event%202026-07-11%20at%2018.37.06.jpeg" alt="Ảnh lưu niệm tại sự kiện Cloud Architect x Meet up 11/07" style="width: 100%; height: auto;">
-  <figcaption>Ảnh lưu niệm của người tham dự và ban tổ chức tại sự kiện.</figcaption>
-</figure>
+### Bài Học Rút Ra
 
-<figure>
-  <img src="/images/Event%202026-07-11%20at%2018.37.09.jpeg" alt="Phần chia sẻ tips thi chứng chỉ AWS" style="width: 100%; height: auto;">
-  <figcaption>Phần chia sẻ Tips & Tricks khi thi các chứng chỉ AWS.</figcaption>
-</figure>
+- Kiến thức lý thuyết cần đi cùng thực hành và ôn luyện; đọc tài liệu là chưa đủ nếu chưa trực tiếp sử dụng dịch vụ.
+- Những câu hỏi em chưa trả lời được giúp em xác định rõ nội dung cần học thêm trước khi tham gia dự án thực tế.
+- Em cần ôn tập AWS services và kiến trúc hệ thống có hệ thống hơn, đồng thời dành thêm thời gian thực hành trên AWS Management Console.
 
-<figure>
-  <img src="/images/Event%202026-07-11%20at%2018.37.12.jpeg" alt="Phần giới thiệu Meet the Frontier Agent" style="width: 100%; height: auto;">
-  <figcaption>Phần giới thiệu Frontier Agent và ứng dụng AI agent trong bảo mật.</figcaption>
-</figure>
-
-> Tổng thể, sự kiện giúp em tích lũy thêm kinh nghiệm về làm việc nhóm, phương pháp ôn thi chứng chỉ AWS và tiềm năng ứng dụng AI agent trong bảo mật phần mềm.
+> Tổng thể, Cloud Architect không chỉ là một cuộc thi mà còn giúp em nhìn lại rõ ràng những kiến thức mình đã nắm vững và những nội dung còn cần cải thiện. Đây là một trải nghiệm học tập thực tế và có giá trị.

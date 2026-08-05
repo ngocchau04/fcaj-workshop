@@ -1,44 +1,38 @@
 ---
 title: "Chia sẻ, đóng góp ý kiến"
-date: 2024-01-01
+date: 2026-08-05
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
+## Cảm nhận chung
 
-### Đánh giá chung
+Chương trình **First Cloud AI Journey – AWS Workforce Bootcamp** mang đến cho em cơ hội tiếp cận AWS theo hướng thực hành và gắn kiến thức với một sản phẩm cụ thể. Việc kết hợp worklog, bài blog, sự kiện chuyên môn, hoạt động nhóm và project cuối kỳ giúp em không chỉ học về dịch vụ AWS mà còn rèn luyện khả năng tự nghiên cứu, ghi chép và trình bày kết quả.
 
-**1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+Điểm em đánh giá cao là chương trình khuyến khích học viên chủ động tìm hiểu và tự giải quyết vấn đề. Thay vì chỉ dừng lại ở lý thuyết, em có thể áp dụng Docker, EC2, EBS, S3, IAM, CloudWatch và AWS Budgets vào dự án RAG Chat, sau đó phân tích những điểm đã làm được và những giới hạn vẫn còn tồn tại.
 
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+## Điều em hài lòng
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+- Nội dung chương trình có tính thực tế và tạo điều kiện để học viên tiếp xúc với các dịch vụ AWS thông dụng.
+- Các buổi chia sẻ và sự kiện giúp em mở rộng kiến thức về cloud, AI, chứng chỉ AWS và kinh nghiệm làm việc thực tế.
+- Quá trình làm project nhóm giúp em học cách phân chia công việc, trao đổi tiến độ và thống nhất tài liệu kỹ thuật.
+- Yêu cầu viết worklog và blog giúp em hình thành thói quen ghi lại quá trình học thay vì chỉ tập trung vào kết quả cuối cùng.
+- Workshop cuối kỳ tạo cơ hội tổng hợp kiến thức thành một quy trình có thể hướng dẫn người khác thực hiện lại.
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+## Những khó khăn em gặp phải
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+- Khối lượng kiến thức về AWS và RAG khá lớn, trong khi thời gian vừa học, vừa triển khai và hoàn thiện báo cáo có giới hạn.
+- Một số lỗi chỉ xuất hiện khi build Docker hoặc triển khai lên EC2 nên cần nhiều thời gian để tìm nguyên nhân và kiểm tra lại.
+- Việc thu thập bằng chứng dễ bị thực hiện muộn, dẫn đến thiếu ảnh trước/sau cho một số bài kiểm thử như persistence và restore.
+- Chi phí cloud và quota của dịch vụ bên ngoài cần được theo dõi thường xuyên trong quá trình thử nghiệm.
 
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+## Đề xuất cho chương trình
 
+1. Mở thêm nhiều ngày cho sinh viên đăng ký lên văn phòng. Số lượng sinh viên tham gia chương trình khá đông nhưng số ngày và số lượt được duyệt hiện còn hạn chế, khiến nhiều bạn khó sắp xếp để có trải nghiệm làm việc trực tiếp. Việc tăng số ngày hoặc chia thêm nhiều khung giờ sẽ tạo cơ hội công bằng hơn cho sinh viên gặp gỡ mentor, trao đổi với các nhóm và tiếp cận môi trường làm việc thực tế.
 
-### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
+## Mong muốn trong tương lai
 
+Em mong chương trình tiếp tục duy trì sự kết hợp giữa cloud và AI, đồng thời có thêm các chủ đề về bảo mật, CI/CD, serverless, observability và đánh giá ứng dụng AI. Nếu có cơ hội, em muốn tiếp tục tham gia các hoạt động chuyên môn, workshop và cộng đồng của FCAJ để củng cố kiến thức và chia sẻ kinh nghiệm với những học viên sau.
 
-### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+Em cảm ơn ban tổ chức, mentor và các thành viên đã hỗ trợ trong quá trình học tập. Những kiến thức và trải nghiệm từ chương trình là nền tảng hữu ích để em tiếp tục phát triển theo định hướng Cloud và AI.

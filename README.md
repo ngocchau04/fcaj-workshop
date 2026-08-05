@@ -2,6 +2,7 @@
 
 Website báo cáo thực tập và workshop của chương trình **First Cloud AI Journey (FCAJ)**. Website được xây dựng bằng [Hugo](https://gohugo.io/) và hỗ trợ hai ngôn ngữ:
 
+- Họ và tên: Đàm Thị Ngọc Châu
 - English: ngôn ngữ mặc định
 - Tiếng Việt: truy cập qua đường dẫn `/vi/`
 

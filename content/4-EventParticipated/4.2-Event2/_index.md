@@ -1,122 +1,98 @@
 ---
 title: "Event 2"
-date: 2024-01-01
+date: 2026-07-11
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Cloud Architect x Meet up 11/07”
+
+### Event Information
+
+- **Event name:** Cloud Architect x Meet up 11/07
+- **Date:** July 11, 2026
+- **Location:** AWS Office, Ho Chi Minh City
+- **Role:** Attendee
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
-
-### Speakers
-
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- Watch the competition between the two remaining teams, **KLKAT** and **Ngũ Đại Hiệp**
+- Learn practical tips for AWS certification exams
+- Explore **Frontier Agent** and the use of AI agents in security
+- Connect with the cloud architecture and AWS technology community
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Competition between KLKAT and Ngũ Đại Hiệp
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+One of the event's main activities was the competition between the two remaining teams, **KLKAT** and **Ngũ Đại Hiệp**. Their presentations and competition allowed me to observe how team members collaborated, analyzed requirements, and developed solutions within a limited time. The activity created an exciting atmosphere and highlighted the importance of logical thinking, teamwork, and the ability to present a technical solution clearly.
 
-#### Transitioning to modern application architecture – Microservices
+#### Tips & Tricks for AWS certification exams
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+The speaker shared several practical techniques for preparing for and taking AWS certification exams:
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+- **Use elimination:** Remove clearly incorrect or irrelevant answers first to narrow the available choices.
+- **Do not overthink:** Stay focused on the question's requirements and favor the simplest, most direct solution that satisfies them.
+- **Watch for keywords:** Pay close attention to terms such as **“NOT”**, **“LEAST”**, and other phrases that can completely change what a question asks.
+- **Understand AWS services:** Knowing the purpose, characteristics, and use cases of each AWS service is more effective than memorizing answers.
 
-#### Domain-Driven Design (DDD)
+#### Meet the Frontier Agent
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+The “Meet the Frontier Agent” session introduced an AI agent for security tasks with three main capabilities:
 
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- **Autonomous Reasoning:** Powered by **Amazon Bedrock**, the agent plans and executes security tasks without continuous human intervention.
+- **Full Lifecycle:** It covers **Design Review**, **Code Security**, and **Active Penetration Testing**.
+- **Verifiable Findings:** Unlike conventional LLM chatbots, it verifies vulnerabilities by attempting real exploitation, producing findings supported by evidence.
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Teamwork and Problem-Solving
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- The competition between KLKAT and Ngũ Đại Hiệp showed that a strong solution combines technical knowledge, effective collaboration, and clear presentation.
+- When working under time constraints, a team should divide responsibilities effectively and focus on the most important requirements.
 
-#### Technical Architecture
+#### AWS Certification Preparation
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- Understand AWS services and their use cases instead of relying on memorization.
+- Elimination and keyword recognition help save time and prevent mistakes caused by missing part of a question.
+- Regular practice with sample questions builds familiarity with exam wording and structure.
 
-#### Modernization Strategy
+#### A New Perspective on AI in Security
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- AI agents can support design reviews, source-code security, and active penetration testing.
+- Autonomous planning enables an agent to handle complex sequences of tasks with less manual work.
+- Security findings should be supported by practical evidence instead of relying only on generated language-model responses.
 
-### Applying to Work
+### Applying the Knowledge
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- Use elimination and keyword recognition when practicing for AWS certification exams.
+- Organize a study plan by AWS service category and combine theory with scenario-based exercises.
+- Improve analysis, teamwork, and presentation skills through competitions and workshops.
+- Explore Amazon Bedrock, AI agents, and their potential use in security-testing workflows.
+- Verify AI-generated results before applying them in real environments.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending **Cloud Architect x Meet up 11/07** was an energetic and valuable experience. The competition between **KLKAT** and **Ngũ Đại Hiệp** taught me more about teamwork, requirement analysis, and solution presentation. The AWS certification tips were practical and could be applied immediately to my study and practice process.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+The Frontier Agent session also broadened my perspective on AI in security. An AI agent can go beyond answering questions to planning, executing tasks, and verifying results. In addition to the technical knowledge, the event provided an opportunity to connect with others who share an interest in cloud technology and AWS.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+### Event Photos
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+<figure>
+  <img src="/images/Event%202026-07-11%20at%2018.37.06.jpeg" alt="Commemorative photo at Cloud Architect x Meet up 11/07" style="width: 100%; height: auto;">
+  <figcaption>Attendees and organizers taking a commemorative photo at the event.</figcaption>
+</figure>
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+<figure>
+  <img src="/images/Event%202026-07-11%20at%2018.37.09.jpeg" alt="AWS certification exam tips session" style="width: 100%; height: auto;">
+  <figcaption>Tips & Tricks for AWS certification exams.</figcaption>
+</figure>
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+<figure>
+  <img src="/images/Event%202026-07-11%20at%2018.37.12.jpeg" alt="Meet the Frontier Agent session" style="width: 100%; height: auto;">
+  <figcaption>An introduction to Frontier Agent and the use of AI agents in security.</figcaption>
+</figure>
 
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, the event helped me gain experience in teamwork, AWS certification preparation, and the potential of AI agents in software security.
