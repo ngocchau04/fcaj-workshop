@@ -8,9 +8,13 @@ pre: " <b> 5. </b> "
 
 This workshop deploys a **demo-ready MVP** from a local environment to Amazon EC2. Kotaemon runs in Docker, application data persists on the root EBS volume, manual backups are copied to Amazon S3, Amazon CloudWatch exposes basic EC2 metrics, and AWS Budgets tracks cost. Gemini API supplies the chat and embedding models outside AWS.
 
-{{% notice warning %}}
-This is a single-server demo architecture, not a production-ready system. The workshop does not present ALB, ECS, ECR, EFS, CloudWatch Logs, CloudWatch Agent, SNS, Systems Manager Parameter Store, Amazon Bedrock, or Cohere as deployed components.
-{{% /notice %}}
+### Team Members
+
+1. **Đàm Thị Ngọc Châu**
+2. **Phan Thị Hồng Nhiên**
+3. **Võ Hoàng Kim Quyên**
+4. **Phan Thị Hải Vân**
+5. **Lê Gia Hân**
 
 ## Learning path
 

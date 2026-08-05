@@ -8,9 +8,13 @@ pre: " <b> 5. </b> "
 
 Workshop này hướng dẫn triển khai một **demo-ready MVP** từ môi trường local lên Amazon EC2. Kotaemon chạy trong Docker, dữ liệu được giữ trên root EBS volume, sao lưu thủ công sang Amazon S3, giám sát bằng các chỉ số EC2 trên Amazon CloudWatch và kiểm soát chi phí bằng AWS Budgets. Gemini API cung cấp mô hình chat và embedding từ bên ngoài AWS.
 
-{{% notice warning %}}
-Đây là kiến trúc một máy chủ dành cho demo, chưa phải hệ thống production-ready. Workshop không xem ALB, ECS, ECR, EFS, CloudWatch Logs, CloudWatch Agent, SNS, Systems Manager Parameter Store, Amazon Bedrock hoặc Cohere là thành phần đã triển khai.
-{{% /notice %}}
+### Thành Viên Nhóm
+
+1. **Đàm Thị Ngọc Châu**
+2. **Phan Thị Hồng Nhiên**
+3. **Võ Hoàng Kim Quyên**
+4. **Phan Thị Hải Vân**
+5. **Lê Gia Hân**
 
 ## Lộ trình
 
