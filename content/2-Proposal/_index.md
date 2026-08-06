@@ -20,6 +20,10 @@ The project is developed as part of the **First Cloud AI Journey – AWS Workfor
 4. **Phan Thị Hải Vân**
 5. **Lê Gia Hân**
 
+### GitHub Repository
+
+[View the FCAJ RAG Chat repository on GitHub](https://github.com/ngocchau04/fcaj-rag-chat)
+
 ## 2. Project Overview
 
 This project proposes deploying the **Kotaemon RAG Chat system** on AWS. Kotaemon is an open-source application that allows users to upload documents and ask questions about their content. The team will configure Gemini models for chat and embeddings, package the application with Docker, and establish deployment, persistent storage, backup, monitoring, and cost-control processes on AWS.

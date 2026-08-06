@@ -1,5 +1,7 @@
 # FCAJ Workshop
 
+**GitHub dự án FCAJ RAG Chat:** [ngocchau04/fcaj-rag-chat](https://github.com/ngocchau04/fcaj-rag-chat)
+
 Website báo cáo thực tập và workshop của chương trình **First Cloud AI Journey (FCAJ)**. Website được xây dựng bằng [Hugo](https://gohugo.io/) và hỗ trợ hai ngôn ngữ:
 
 - English: ngôn ngữ mặc định

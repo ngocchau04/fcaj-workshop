@@ -20,6 +20,10 @@ Project được thực hiện trong khuôn khổ chương trình **First Cloud 
 4. **Phan Thị Hải Vân**
 5. **Lê Gia Hân**
 
+### Kho Mã Nguồn GitHub
+
+[Xem repository FCAJ RAG Chat trên GitHub](https://github.com/ngocchau04/fcaj-rag-chat)
+
 ## 2. Giới Thiệu Tổng Quát Project
 
 Project đề xuất triển khai hệ thống **RAG Chat Kotaemon** trên AWS. Kotaemon là ứng dụng mã nguồn mở cho phép người dùng tải tài liệu và đặt câu hỏi theo nội dung tài liệu đã cung cấp. Nhóm cấu hình mô hình Gemini cho chức năng chat và embedding, đóng gói ứng dụng bằng Docker, đồng thời xây dựng quy trình triển khai, lưu trữ, sao lưu, giám sát và kiểm soát chi phí trên AWS.

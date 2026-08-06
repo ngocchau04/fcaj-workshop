@@ -16,6 +16,10 @@ This workshop deploys a **demo-ready MVP** from a local environment to Amazon EC
 4. **Phan Thị Hải Vân**
 5. **Lê Gia Hân**
 
+## GitHub repository
+
+[View the FCAJ RAG Chat repository on GitHub](https://github.com/ngocchau04/fcaj-rag-chat)
+
 ## Learning path
 
 1. [Introduction](5.1-introduction/)

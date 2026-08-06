@@ -121,4 +121,8 @@ This is a small configuration change, but it provides a much clearer understandi
 - [Parameter Store parameter types and SecureString](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-a-parameter.html)
 - [Creating a Parameter Store parameter using the AWS CLI](https://docs.aws.amazon.com/systems-manager/latest/userguide/param-create-cli.html)
 
+## Published post
+
+[I once hardcoded an API key directly in an ECS Task Definition — here is how we corrected it with AWS Systems Manager Parameter Store](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2235479093883717&ref=share)
+
 **#AWSStudyGroup #FCAJ #AmazonECS #AWSFargate #ParameterStore #IAM #Security #GeminiAPI**

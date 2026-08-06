@@ -121,4 +121,8 @@ Ngoài ra, Parameter Store chỉ mã hóa **giá trị** của SecureString; tê
 - [Parameter Store parameter types and SecureString](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-a-parameter.html)
 - [Creating a Parameter Store parameter using the AWS CLI](https://docs.aws.amazon.com/systems-manager/latest/userguide/param-create-cli.html)
 
+## Bài viết đã đăng
+
+[Mình từng hardcode API Key ngay trong task definition ECS – đây là cách tụi mình sửa lại bằng AWS Systems Manager Parameter Store](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2235479093883717&ref=share)
+
 **#AWSStudyGroup #FCAJ #AmazonECS #AWSFargate #ParameterStore #IAM #Security #GeminiAPI**

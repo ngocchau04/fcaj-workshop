@@ -16,6 +16,10 @@ Workshop này hướng dẫn triển khai một **demo-ready MVP** từ môi tr�
 4. **Phan Thị Hải Vân**
 5. **Lê Gia Hân**
 
+## Kho mã nguồn GitHub
+
+[Xem repository FCAJ RAG Chat trên GitHub](https://github.com/ngocchau04/fcaj-rag-chat)
+
 ## Lộ trình
 
 1. [Giới thiệu](5.1-introduction/)
