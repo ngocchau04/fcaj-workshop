@@ -45,7 +45,7 @@ Through weekly worklogs, technical blog posts, events, and the group project, I 
 | 4 | Initiative | I actively investigate problems and suggest solutions, although selecting the best approach can still take time. | ✅ | ☐ | ☐ |
 | 5 | Teamwork | I coordinate, share information, and support the completion of shared project content. | ✅ | ☐ | ☐ |
 | 6 | Communication and presentation | My technical explanations have improved; I still need to be more concise and confident when presenting. | ✅ | ☐ | ☐ |
-| 7 | Problem solving | I diagnose issues layer by layer and rely on evidence, but need more experience with complex incidents. | ☐ | ✅ | ☐ |
+| 7 | Problem solving | I diagnose issues layer by layer and rely on evidence, but need more experience with complex incidents. | ✅ | ☐ | ☐ |
 | 8 | Time management | I track progress through worklogs; testing and evidence collection should begin earlier. | ✅ | ☐ | ☐ |
 | 9 | Overall completion | I completed a demo-ready MVP and its workshop documentation, with several items still requiring further verification. | ✅ | ☐ | ☐ |
 

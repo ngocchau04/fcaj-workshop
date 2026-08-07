@@ -45,7 +45,7 @@ Thông qua các worklog, bài blog, sự kiện chuyên môn và quá trình th�
 | 4 | Tính chủ động | Chủ động tìm nguyên nhân và đề xuất hướng xử lý; đôi lúc vẫn cần thêm thời gian để lựa chọn giải pháp tối ưu. | ✅ | ☐ | ☐ |
 | 5 | Làm việc nhóm | Phối hợp, chia sẻ thông tin và hỗ trợ hoàn thiện nội dung chung của nhóm. | ✅ | ☐ | ☐ |
 | 6 | Giao tiếp và trình bày | Đã tiến bộ trong việc diễn giải nội dung kỹ thuật; cần trình bày ngắn gọn và tự tin hơn khi thuyết trình. | ✅ | ☐ | ☐ |
-| 7 | Giải quyết vấn đề | Biết kiểm tra theo từng lớp và dựa trên bằng chứng; cần rèn luyện thêm với các sự cố phức tạp. | ☐ | ✅ | ☐ |
+| 7 | Giải quyết vấn đề | Biết kiểm tra theo từng lớp và dựa trên bằng chứng; cần rèn luyện thêm với các sự cố phức tạp. | ✅ | ☐ | ☐ |
 | 8 | Quản lý thời gian | Có theo dõi tiến độ bằng worklog; cần phân bổ thời gian kiểm thử và hoàn thiện bằng chứng sớm hơn. | ✅ | ☐ | ☐ |
 | 9 | Mức độ hoàn thành tổng thể | Đã hoàn thành một demo-ready MVP và tài liệu workshop, nhưng vẫn còn các hạng mục cần tiếp tục xác nhận. | ✅ | ☐ | ☐ |
 
