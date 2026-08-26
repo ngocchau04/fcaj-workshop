@@ -25,12 +25,12 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 22/06/2026 đến ngày 15/08/2026
 
-<!-- ![Ảnh đại diện của bạn](../static/images/AnhDaiDien.jpg) -->
+![Ảnh đại diện của bạn](/images/AnhDaiDien.jpg)
 
-<img
+<!-- <img
   src="../static/images/AnhDaiDien.jpg"
   alt="Ảnh đại diện của bạn"
-  style="width: 300px; height: 400px; object-fit: cover;">
+  style="width: 300px; height: 400px; object-fit: cover;"> -->
 
 ### Nội dung báo cáo
 

@@ -28,12 +28,12 @@ chapter: false
 
 &emsp; **Internship Duration:** From 22/06/2026 to 15/08/2026
 
-<!-- ![Your profile picture](/images/AnhDaiDien.jpg) -->
+![Your profile picture](/images/AnhDaiDien.jpg)
 
-<img
+<!-- <img
   src="../static/images/AnhDaiDien.jpg"
   alt="Your profile picture"
-  style="width: 300px; height: 400px; object-fit: cover;">
+  style="width: 300px; height: 400px; object-fit: cover;"> -->
 
 ### Report Content
 
