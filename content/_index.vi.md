@@ -27,7 +27,7 @@ chapter: false
 
 <!-- ![Ảnh đại diện của bạn](/images/AnhDaiDien.jpg) -->
 
-{{< figure src="/images/AnhDaiDien.jpg" title="My profile picture" width="300" height="400" >}}
+{{< figure src="images/AnhDaiDien.jpg" title="My profile picture" width="300" height="400" >}}
 
 <!-- <img
   src="../static/images/AnhDaiDien.jpg"
