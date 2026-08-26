@@ -31,7 +31,7 @@ chapter: false
 <!-- ![Your profile picture](/images/AnhDaiDien.jpg) -->
 
 <img
-  src="/images/AnhDaiDien.jpg"
+  src="../static/images/AnhDaiDien.jpg"
   alt="Your profile picture"
   style="width: 300px; height: 400px; object-fit: cover;">
 

@@ -28,7 +28,7 @@ chapter: false
 <!-- ![Ảnh đại diện của bạn](../static/images/AnhDaiDien.jpg) -->
 
 <img
-  src="/images/AnhDaiDien.jpg"
+  src="../static/images/AnhDaiDien.jpg"
   alt="Ảnh đại diện của bạn"
   style="width: 300px; height: 400px; object-fit: cover;">
 
